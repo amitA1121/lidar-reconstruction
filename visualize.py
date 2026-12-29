@@ -14,7 +14,7 @@ def show_points(points: list[Point]) -> None:
 
     fig = go.Figure()
 
-    fig.add_trace(create_trace(ground, "ground", "brown", 4))
-    fig.add_trace(create_trace(above_ground, "above_ground", "green", 6))
+    fig.add_trace(create_trace(ground, "ground", "brown", 2))
+    fig.add_trace(create_trace(above_ground, "above_ground", "green", 2))
 
     fig.show()
